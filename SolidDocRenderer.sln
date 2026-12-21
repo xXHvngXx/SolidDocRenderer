@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SolidDocRenderer", "SolidDocRenderer.csproj", "{D814336F-0750-4530-AF85-0546586062AA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D814336F-0750-4530-AF85-0546586062AA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D814336F-0750-4530-AF85-0546586062AA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D814336F-0750-4530-AF85-0546586062AA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D814336F-0750-4530-AF85-0546586062AA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B6469E7F-4E1C-4494-BF5D-23D7853005DA}
+	EndGlobalSection
+EndGlobal
